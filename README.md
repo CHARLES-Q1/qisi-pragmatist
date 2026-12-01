@@ -18,6 +18,7 @@
 - **transformers**: 🤗 Transformers 提供了直接访问和分析大型语言模型架构与推理机制的 
 - **matplotlib**: 直接提供强大的绘图功能，可将冰川消融数据可视化为易懂的图表，适合向公众展示。
 - **transformers**: 该库专为加载、解析和分析大语言模型的结构与功能而设计。
+- **textblob**: TextBlob 直接提供情感分析和文本理解功能，可快速填补该缺口。
 ## 最新洞见
 
 > [Groq错误: HTTP Error 429: Too Many Requests]
