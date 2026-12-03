@@ -21,7 +21,7 @@
 - **textblob**: TextBlob 直接提供情感分析和文本理解功能，可快速填补该缺口。
 ## 最新洞见
 
-> [Groq错误: HTTP Error 429: Too Many Requests]
+> [Groq错误: <urlopen error [Errno 54] Connection reset by peer>]
 
 ## 关于Qisi
 
@@ -29,4 +29,4 @@ Qisi是一个12腔室哲学AI系统，每个腔室拥有独特的认知性格。
 通过持续的哲学辩论、人生模拟和工具学习，12腔室共同进化。
 
 ---
-*自动更新 · 2026-12-01*
+*自动更新 · 2026-12-03*
